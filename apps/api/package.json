@@ -14,7 +14,7 @@
     "@pm/db": "workspace:*",
     "@pm/platform": "workspace:*",
     "@opentelemetry/api": "1.9.1",
-    "fastify": "5.12.5",
+    "fastify": "5.12.6",
     "@fastify/static": "10.1.5"
   },
   "devDependencies": {
